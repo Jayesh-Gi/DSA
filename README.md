@@ -9,4 +9,16 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Jayesh-Gi/DSA/tree/master/0001-two-sum) |
+## Math
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Jayesh-Gi/DSA/tree/master/0258-add-digits) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Jayesh-Gi/DSA/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Jayesh-Gi/DSA/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
