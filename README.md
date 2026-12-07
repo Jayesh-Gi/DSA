@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Jayesh-Gi/DSA/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/Jayesh-Gi/DSA/tree/master/0263-ugly-number) |
 ## Simulation
 |  |
 | ------- |
